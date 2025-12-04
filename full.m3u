@@ -1,0 +1,69 @@
+#EXTM3U
+
+###########  Ф И Л Ь М Ы  ###########
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2f/AMC_logo_2019.svg" group-title="Фильмы",AMC
+https://amc-tv.ru/stream/amc.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/TV-3_logo_2021.svg" group-title="Фильмы",ТВ-3
+https://tv3-tv.ru/stream/tv3.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/Cinema_tv_russia.svg" group-title="Фильмы",Cinema
+https://cinema-tv.ru/stream/cinema.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Russian_Illusion_logo.svg" group-title="Фильмы",Русский Иллюзион
+https://illusion-tv.ru/stream/illusion.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f1/Menshoye_kino_logo.svg" group-title="Фильмы",Мужское Кино
+https://menskoe-tv.ru/stream/mk.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/NEW_Channel_logo.svg" group-title="Фильмы",NEW (премьеры)
+https://okkost-live.cdnvideo.ru/okkost/okkost-new-hd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/PREMIER_logo.svg" group-title="Фильмы",PREMIER
+https://okkost-live.cdnvideo.ru/okkost/okkost-premier-hd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Kino1TV_logo.svg" group-title="Фильмы",Кино1ТВ
+https://kino1tv-live.cdnvideo.ru/kino1tv/kino1tv-hd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/More_TV_logo.svg" group-title="Фильмы",More TV
+https://moretv-live.cdnvideo.ru/moretv/moretv-hd/playlist.m3u8
+
+###########  С П О Р Т  ###########
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/Match_TV_logo.svg" group-title="Спорт",Матч ТВ
+https://edge1.1internet.tv/dash-live2/streams/match/matchdash.mpd
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Match_Premier_logo.svg" group-title="Спорт",Матч! Премер
+https://premier-tv.ru/stream/premier.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Match_Football_3_logo.svg" group-title="Спорт",Матч! Футбол 3
+https://football3-tv.ru/stream/f3.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/KHL_TV_logo.svg" group-title="Спорт",КХЛ ТВ
+https://khl-tv.ru/stream/khl.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5b/Fightbox_logo.svg" group-title="Спорт",FightBox
+https://fightbox-tv.ru/stream/fb.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/Sport_5_logo.svg" group-title="Спорт",Sport 5 IL
+https://sport5-lh.akamaihd.net/i/sport5_1@182639/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/5plus_logo.svg" group-title="Спорт",Sport 5+ (5PLUS)
+https://sport5plus-lh.akamaihd.net/i/sport5plus_1@182640/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/One_Sport_logo.svg" group-title="Спорт",One Sport
+https://onesport-lh.akamaihd.net/i/onesport_1@427351/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/5GOLD_logo.svg" group-title="Спорт",5GOLD
+https://5gold-lh.akamaihd.net/i/5gold_1@182641/master.m3u8
+#EXTINF:-1 tvg-logo="https://okko.tv/icons/okko-sport.svg" group-title="Спорт",OKKO Спорт
+https://okkost-live.cdnvideo.ru/okkost/okkost-sport-hd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://okko.tv/icons/okko-football.svg" group-title="Спорт",OKKO Спорт.Футбол
+https://okkost-live.cdnvideo.ru/okkost/okkost-football-hd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://matchtv.ru/icons/futbol1.svg" group-title="Спорт",Матч! Футбол 1
+https://matchtv.cdnvideo.ru/matchtv/futbol1_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://matchtv.ru/icons/futbol2.svg" group-title="Спорт",Матч! Футбол 2
+https://matchtv.cdnvideo.ru/matchtv/futbol2_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://matchtv.ru/icons/futbol3.svg" group-title="Спорт",Матч! Футбол 3
+https://matchtv.cdnvideo.ru/matchtv/futbol3_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://matchtv.ru/icons/futbol4.svg" group-title="Спорт",Матч! Футбол 4
+https://matchtv.cdnvideo.ru/matchtv/futbol4_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Eurosport_1_logo.svg" group-title="Спорт",Eurosport 1
+https://eurosport-1-eu.ssl.cdn-cd.net/live/eurosport1/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurosport_2_logo.svg" group-title="Спорт",Eurosport 2
+https://eurosport-2-eu.ssl.cdn-cd.net/live/eurosport2/master.m3u8
+
+###########  Н О В О С Т И  ###########
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/BBC_News_2022.svg" group-title="Новости",BBC News
+https://vs-hls-pushb-uk-live.akamaized.net/x=3/9/i/bbc_news_24@109556/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/CNN_logo_2014.svg" group-title="Новости",CNN Int.
+https://cnn-cnninternational-1-de.playouts.now.amagi.tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/Sky_News_logo.svg" group-title="Новости",Sky News
+https://siloh.pluto.tv/lilo/production/SkyNews/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FRANCE_24_logo.svg" group-title="Новости",France 24
+https://f24hls-i.akamaihd.net/hls/live/520438/F24_EN/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/Al_Jazeera_Media_Network_logo.svg" group-title="Новости",Al Jazeera Eng.
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
